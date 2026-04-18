@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Heet Gala — Cybersecurity Engineer</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ══════════════════ NAV ══════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav-brand">
+    <span class="nav-initials">HG</span>
+    <div class="nav-info">
+      <span class="nav-name">Heet Gala</span>
+      <span class="nav-role">Defender of Digital Infrastructure</span>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="#home"           class="nav-link" data-section="home">Home</a>
+    <a href="#about"          class="nav-link" data-section="about">About</a>
+    <a href="#experience"     class="nav-link" data-section="experience">Experience</a>
+    <a href="#projects"       class="nav-link" data-section="projects">Projects</a>
+    <a href="#research"       class="nav-link" data-section="research">Research</a>
+    <a href="#blog"           class="nav-link" data-section="blog">Blog</a>
+    <a href="#contact"        class="nav-link" data-section="contact">Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle dark/light mode">
+      <span class="theme-icon"></span>
+    </button>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#research">Research</a>
+  <a href="#blog">Blog</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ══════════════════ 1. HERO ══════════════════ -->
+<section class="section hero" id="home">
+  <div class="hero-top">
+    <div class="card hero-main">
+      <div class="hero-avatar-row">
+        <div class="memoji-placeholder">🧑‍💻</div>
+        <!-- Replace with: <img src="memoji.png" class="memoji-img" alt="Heet Gala"/> -->
+      </div>
+      <h1 class="hero-heading">Hello, <em class="accent">I'm Heet</em> —<br/>Securing Systems<br/>Through Creative Solutions</h1>
+      <p class="hero-sub">I believe security is a form of creative expression — building systems that are powerful, safe, resilient, and meaningful. From defending applications to hardening cloud environments, I craft solutions that make technology more trustworthy.</p>
+      <div class="hero-ctas">
+        <span class="badge">🔍 Open for cybersecurity roles &amp; consulting</span>
+        <a href="#contact" class="btn btn-primary">Get in Touch ↗</a>
+      </div>
+    </div>
+    <div class="card hero-side-card">
+      <div class="hero-avatar-visual">
+        <div class="avatar-blob"></div>
+        <span class="avatar-emoji">🛡️</span>
+      </div>
+      <p class="brands-label">Brands I've <em class="accent">worked with</em></p>
+      <div class="brands-scroll">
+        <span>IIFL Finance</span><span>5Paisa</span><span>IEEE</span><span>Virginia Tech</span><span>UMD</span>
+      </div>
+    </div>
+  </div>
+  <div class="stats-row">
+    <div class="card stat-card"><div class="stat-num">24+</div><div class="stat-label">Security Assessments</div></div>
+    <div class="card stat-card"><div class="stat-num">33</div><div class="stat-label">Critical Vulns Fixed</div></div>
+    <div class="card stat-card"><div class="stat-num">98%</div><div class="stat-label">Attack Surface Reduced</div></div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <span>Penetration Testing</span><span class="dot">✦</span>
+    <span>Cloud Security</span><span class="dot">✦</span>
+    <span>Threat Intelligence</span><span class="dot">✦</span>
+    <span>Red Teaming</span><span class="dot">✦</span>
+    <span>Network Security</span><span class="dot">✦</span>
+    <span>Malware Analysis</span><span class="dot">✦</span>
+    <span>SIEM &amp; Incident Response</span><span class="dot">✦</span>
+    <span>DevSecOps</span><span class="dot">✦</span>
+    <span>Zero Trust Architecture</span><span class="dot">✦</span>
+    <span>Vulnerability Assessment</span><span class="dot">✦</span>
+    <span>Penetration Testing</span><span class="dot">✦</span>
+    <span>Cloud Security</span><span class="dot">✦</span>
+    <span>Threat Intelligence</span><span class="dot">✦</span>
+    <span>Red Teaming</span><span class="dot">✦</span>
+    <span>Network Security</span><span class="dot">✦</span>
+    <span>Malware Analysis</span><span class="dot">✦</span>
+  </div>
+</div>
+
+<!-- ══════════════════ 2. ABOUT ══════════════════ -->
+<section class="section" id="about">
+  <div class="about-grid">
+    <div class="card about-main-card">
+      <div class="eyebrow">👋 About Me</div>
+      <h2 class="section-title" style="margin-bottom:1rem;">The <em class="accent">Story</em> Behind the Shield</h2>
+      <p style="color:var(--text-muted);margin-bottom:1rem;">I'm a cybersecurity engineer with a deep passion for offensive security, cloud infrastructure protection, and building intelligent threat detection systems. Currently pursuing a Master of Engineering in Cybersecurity at the University of Maryland, College Park (GPA 4.0), with hands-on industry experience at IIFL Finance and 5Paisa.</p>
+      <p style="color:var(--text-muted);margin-bottom:1rem;">My work sits at the intersection of red teaming, cloud security, and applied machine learning — from conducting real penetration tests on production infrastructure to publishing research in IEEE. I believe every system has a story to tell, and I'm here to read between the lines before the adversary does.</p>
+      <p style="color:var(--text-muted);">When I'm not breaking into things (ethically), I'm mentoring students, competing in CTFs, writing on Medium, or attending DEF CON and Black Hat to stay ahead of the curve.</p>
+      <div class="about-ctas" style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+        <a href="#experience" class="btn btn-primary">View Experience ↗</a>
+        <a href="Heet-Rajesh-Gala-Resume.pdf" download class="btn btn-secondary">Download Resume ↗</a>
+      </div>
+    </div>
+    <div class="about-sidebar">
+      <div class="card about-quick-card">
+        <div class="eyebrow" style="margin-bottom:1rem;">⚡ Quick Facts</div>
+        <ul class="quick-facts">
+          <li><span class="qf-icon">🎓</span><div><strong>M.Eng. Cybersecurity</strong><span>University of Maryland · GPA 4.0</span></div></li>
+          <li><span class="qf-icon">📍</span><div><strong>Based in</strong><span>United States</span></div></li>
+          <li><span class="qf-icon">💼</span><div><strong>Available for</strong><span>Full-time, Consulting, Research</span></div></li>
+          <li><span class="qf-icon">🔐</span><div><strong>Focus Areas</strong><span>Red Teaming · Cloud Security · ML/IDS</span></div></li>
+          <li><span class="qf-icon">📄</span><div><strong>Published</strong><span>IEEE · REL Symposium 2025</span></div></li>
+          <li><span class="qf-icon">🏆</span><div><strong>CTF Ranking</strong><span>Top 1000 / 10,000+ teams globally</span></div></li>
+        </ul>
+      </div>
+      <div class="card about-skills-snapshot">
+        <div class="eyebrow" style="margin-bottom:1rem;">🎯 Core Expertise</div>
+        <div class="expertise-tags">
+          <span class="exp-tag">Penetration Testing</span>
+          <span class="exp-tag">AWS Cloud Security</span>
+          <span class="exp-tag">Deep Learning / IDS</span>
+          <span class="exp-tag">Red Teaming</span>
+          <span class="exp-tag">Malware Analysis</span>
+          <span class="exp-tag">SIEM / Incident Response</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ 3. EXPERIENCE & EDUCATION ══════════════════ -->
+<section class="section" id="experience">
+  <div class="exp-grid">
+    <div class="card exp-header-card">
+      <div class="eyebrow">💼 Career Path</div>
+      <h2 class="exp-title">Experience &amp;<br/><em class="accent">Education</em></h2>
+      <p class="exp-intro">Hands-on security roles, rigorous academic training, and cutting-edge research.</p>
+    </div>
+
+    <div class="card exp-list-card">
+      <h3 class="card-title">Professional Experience</h3>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <div class="tl-header"><strong>Information Security Analyst</strong><span class="tl-date">Jan – Jun 2025</span></div>
+            <div class="tl-company">IIFL Finance · India</div>
+            <ul class="tl-bullets">
+              <li>Vulnerability assessments &amp; pen testing on 10+ web apps, 5 APIs, 3 internal networks as part of red teaming initiatives</li>
+              <li>Identified 7 privilege escalation paths and lateral movement techniques, improving perimeter defense by 15%</li>
+              <li>Prepared 10+ audit documents aligned with RBI &amp; ISO 27001, reducing compliance risk exposure by 20%</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <div class="tl-header"><strong>Application Security Analyst</strong><span class="tl-date">May – Jul 2024</span></div>
+            <div class="tl-company">5Paisa · India</div>
+            <ul class="tl-bullets">
+              <li>Penetration tested 8+ production web &amp; mobile apps, identifying 3 critical vulnerabilities with a 95% remediation rate</li>
+              <li>Created 10+ testing templates, reducing onboarding time for new analysts by 30%</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card edu-card">
+      <h3 class="card-title">🎓 Academic Journey</h3>
+      <div class="edu-list">
+        <div class="edu-item"><span class="edu-icon">🌐</span><div><div class="edu-school">University of Maryland, College Park</div><div class="edu-degree">M.Eng. in Cybersecurity Engineering (PMCY) · GPA 4.0</div><div class="edu-date">2025 – 2027</div></div></div>
+        <div class="edu-item"><span class="edu-icon">☁️</span><div><div class="edu-school">University of Maryland, College Park</div><div class="edu-degree">Graduate Certificate in Cloud Engineering</div><div class="edu-date">2025 – 2027</div></div></div>
+        <div class="edu-item"><span class="edu-icon">💻</span><div><div class="edu-school">NMIMS University</div><div class="edu-degree">B.Tech — Computer Science Engineering (Cybersecurity) · GPA 3.9</div><div class="edu-date">2021 – 2025</div></div></div>
+        <div class="edu-item"><span class="edu-icon">🏫</span><div><div class="edu-school">Virginia Polytechnic Institute (Virginia Tech)</div><div class="edu-degree">Cybersecurity Certificate</div><div class="edu-date">2021 – 2025</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ 4. CERTIFICATIONS ══════════════════ -->
+<section class="section" id="certifications">
+  <div class="section-header">
+    <div class="eyebrow">🏅 Verified Credentials</div>
+    <h2 class="section-title">Certifi<em class="accent">cations</em></h2>
+    <p class="section-sub">Industry-recognized credentials validating hands-on expertise in offensive security, cloud, and governance.</p>
+  </div>
+
+  <div class="certs-grid">
+    <div class="card cert-card"><div class="cert-logo tcm-logo">TCM</div><div class="cert-body"><div class="cert-issuer">TCM Security</div><div class="cert-name">Practical Ethical Hacking</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo comptia-logo">Sec+</div><div class="cert-body"><div class="cert-issuer">CompTIA</div><div class="cert-name">Security+</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo isc2-logo">ISC²</div><div class="cert-body"><div class="cert-issuer">ISC2</div><div class="cert-name">Certified in Cybersecurity (CC)</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo cwl-logo">CWL</div><div class="cert-body"><div class="cert-issuer">CyberWarFare Labs</div><div class="cert-name">Certified Red Team Analyst</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card pursuing-card"><div class="cert-logo ine-logo">INE</div><div class="cert-body"><div class="cert-issuer">INE Security</div><div class="cert-name">eJPT — Junior Penetration Tester</div><span class="pursuing-badge">Pursuing</span></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo aws-logo">AWS</div><div class="cert-body"><div class="cert-issuer">Amazon Web Services</div><div class="cert-name">Cloud Security · Storage · Compute</div></div><div class="cert-glow"></div></div>
+  </div>
+
+  <div class="certs-extra-label">Additional Credentials</div>
+  <div class="certs-grid">
+    <div class="card cert-card"><div class="cert-logo ec-logo">EC²</div><div class="cert-body"><div class="cert-issuer">EC-Council</div><div class="cert-name">Ethical Hacking Essentials</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo ec-logo">EC²</div><div class="cert-body"><div class="cert-issuer">EC-Council</div><div class="cert-name">Digital Forensics Essentials</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo li-logo">in</div><div class="cert-body"><div class="cert-issuer">LinkedIn Learning</div><div class="cert-name">Application Security in DevSecOps</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo li-logo">in</div><div class="cert-body"><div class="cert-issuer">LinkedIn Learning</div><div class="cert-name">Governance, Risk &amp; Compliance</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo li-logo">in</div><div class="cert-body"><div class="cert-issuer">LinkedIn Learning</div><div class="cert-name">DevSecOps</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo aws-logo">AWS</div><div class="cert-body"><div class="cert-issuer">Amazon Web Services</div><div class="cert-name">Online Privacy &amp; Data Safety</div></div><div class="cert-glow"></div></div>
+    <div class="card cert-card"><div class="cert-logo msme-logo">GOI</div><div class="cert-body"><div class="cert-issuer">MSME PPDCAGRA</div><div class="cert-name">Cybersecurity</div></div><div class="cert-glow"></div></div>
+  </div>
+</section>
+
+<!-- ══════════════════ 5. RESEARCH PROJECTS ══════════════════ -->
+<section class="section" id="research">
+  <div class="section-header">
+    <div class="eyebrow">🔬 Academic &amp; Applied</div>
+    <h2 class="section-title">Research <em class="accent">Projects</em></h2>
+    <p class="section-sub">Deep technical work at the intersection of machine learning, cloud security, and threat detection — published and in-progress.</p>
+  </div>
+  <div class="research-grid">
+    <div class="card research-card">
+      <div class="research-tag-row"><span class="tag tag-pub">IEEE Published</span><span class="research-year">2025</span></div>
+      <div class="research-icon">🧠</div>
+      <h3 class="research-title">AI-Based Intrusion Detection System (IDS)</h3>
+      <p class="research-desc">Deep learning-based IDS detecting DDoS and SQL Injection attacks using a hybrid RNN-LSTM architecture trained on 50,000+ network samples. Achieved 97% detection accuracy, outperforming signature-based solutions by 25%.</p>
+      <div class="research-footer">
+        <p class="proj-stack">TensorFlow · Keras · Python · Scikit-learn</p>
+        <a href="#" class="btn btn-sm btn-outline" onclick="return false;">View Paper ↗</a>
+      </div>
+    </div>
+    <div class="card research-card">
+      <div class="research-tag-row"><span class="tag tag-pub">REL Symposium 2025</span><span class="research-year">2025</span></div>
+      <div class="research-icon">☁️</div>
+      <h3 class="research-title">Cloud Threat Detection &amp; Response System</h3>
+      <p class="research-desc">Cloud-native monitoring and alerting system using SIEM tools to detect, triage, and respond to threats in real time across multi-cloud environments. Presented at REL Poster Symposium 2025.</p>
+      <div class="research-footer">
+        <p class="proj-stack">AWS · Splunk · CloudWatch · Python</p>
+        <a href="#" class="btn btn-sm btn-outline" onclick="return false;">View Poster ↗</a>
+      </div>
+    </div>
+    <div class="card research-card wip-card">
+      <div class="research-tag-row"><span class="tag tag-wip">🔄 In Progress</span><span class="research-year">2026</span></div>
+      <div class="research-icon">⚙️</div>
+      <h3 class="research-title">Automated YARA Rule Generator from Malware Sandbox Behavior</h3>
+      <p class="research-desc">Building an automated pipeline that extracts behavioral indicators from malware sandbox reports and synthesizes precise YARA detection rules — reducing manual threat hunting time and improving rule accuracy.</p>
+      <div class="research-footer">
+        <p class="proj-stack">Python · YARA · Cuckoo Sandbox · ML</p>
+        <span class="wip-badge">Currently Working</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ 6. SHOWCASE PROJECTS ══════════════════ -->
+<section class="section" id="projects">
+  <div class="section-header">
+    <div class="eyebrow">🛡️ My Security</div>
+    <h2 class="section-title">Showcase <em class="accent">Projects</em></h2>
+    <p class="section-sub">Security work reflecting a passion for identifying vulnerabilities, hardening systems, and building resilient digital defenses.</p>
+  </div>
+
+  <div class="projects-grid">
+    <div class="card project-card featured">
+      <div class="proj-img aws-img"><div class="proj-label">Cloud Pentesting &amp; Hardening</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">AWS</span><span class="tag">Pentesting</span><span class="tag">Hardening</span></div>
+        <h3 class="proj-title">AWS Cloud Security Hardening</h3>
+        <p class="proj-desc">Comprehensive security assessment of an AWS-hosted e-commerce infrastructure. Identified 33 critical vulnerabilities across 6 security domains including SQL injection, XSS, IDOR, and authentication bypasses. Achieved 98% attack surface reduction aligned with OWASP, NIST, and CIS Benchmarks.</p>
+        <div class="proj-results">
+          <div class="result-item"><strong>98%</strong><span>Attack surface reduction</span></div>
+          <div class="result-item"><strong>33</strong><span>Critical vulns fixed</span></div>
+          <div class="result-item"><strong>6</strong><span>Security domains</span></div>
+        </div>
+        <p class="proj-stack">AWS EC2 · VPC · IAM · Systems Manager · Secrets Manager · Burp Suite · SQLMap · Nmap</p>
+      </div>
+    </div>
+
+    <div class="card project-card">
+      <div class="proj-img ids-img"><div class="proj-label">Research-Driven ML Security</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">Python</span><span class="tag">Deep Learning</span><span class="tag">IDS</span></div>
+        <h3 class="proj-title">DL-Based Intrusion Detection System</h3>
+        <p class="proj-desc">Hybrid RNN-LSTM model detecting DDoS and SQL injection attacks, processing 50,000+ network traffic samples. Published in IEEE — outperforming conventional IDS by 25% in zero-day detection.</p>
+        <p class="proj-stack">TensorFlow · Keras · Scikit-learn · Pandas · NumPy</p>
+      </div>
+    </div>
+
+    <div class="card project-card">
+      <div class="proj-img pentest-img"><div class="proj-label">Pentesting &amp; Security Solutions</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">GCP</span><span class="tag">Black-box</span><span class="tag">Metasploit</span></div>
+        <h3 class="proj-title">Humbleify Penetration Testing</h3>
+        <p class="proj-desc">Black-box testing on 16 GCP-hosted servers. Discovered 25 vulnerabilities and delivered 16 remediation actions — improving overall security posture by 40%.</p>
+        <p class="proj-stack">Nmap · Hydra · Burp Suite · SQLMap · Metasploit</p>
+      </div>
+    </div>
+
+    <div class="card project-card">
+      <div class="proj-img scanner-img"><div class="proj-label">Security Automation</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">Linux</span><span class="tag">Bash</span><span class="tag">Automation</span></div>
+        <h3 class="proj-title">Linux Security Scanner</h3>
+        <p class="proj-desc">Automated security assessment tool for Linux endpoints — scanning for misconfigurations, privilege escalation paths, and policy violations across systems.</p>
+        <p class="proj-stack">Bash · Python · Linux · OpenSSL · Ansible</p>
+      </div>
+    </div>
+
+    <div class="card project-card">
+      <div class="proj-img cloud-fw-img"><div class="proj-label">AI-Driven Cloud Risk Management</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">AI</span><span class="tag">Blockchain</span><span class="tag">Cloud</span></div>
+        <h3 class="proj-title">Next-Gen Cloud Security Framework</h3>
+        <p class="proj-desc">Designed an AI-driven cloud risk management framework integrating blockchain-based audit trails for security transparency. Aligned with ISO, NIST, GDPR, and DPDPA standards — providing automated policy enforcement and real-time compliance monitoring.</p>
+        <p class="proj-stack">Python · TensorFlow · Hyperledger · AWS</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ 7. EARLIER WORK ══════════════════ -->
+<section class="section" id="earlier-work">
+  <div class="section-header">
+    <div class="eyebrow">📁 Background</div>
+    <h2 class="section-title">Earlier <em class="accent">Work</em></h2>
+    <p class="section-sub">Spanning systems programming, data engineering, ML, and full-stack development.</p>
+  </div>
+
+  <div class="projects-grid">
+    <div class="card project-card">
+      <div class="proj-img mips-img"><div class="proj-label">Systems &amp; Low-Level Programming</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">Python</span><span class="tag">Assembly</span><span class="tag">Systems</span></div>
+        <h3 class="proj-title">MIPS Assembly Language Converter</h3>
+        <p class="proj-desc">Built a Python-based system to convert MIPS assembly instructions into hexadecimal machine code. Implemented modular parsing and instruction mapping to simulate low-level execution behavior.</p>
+        <p class="proj-stack">Python · MIPS · SPIM · Low-Level Systems</p>
+        <a href="https://github.com/heetgala/MIPS-Assembly-Language-Converter" target="_blank" rel="noopener" class="btn btn-sm btn-outline">View Project ↗</a>
+      </div>
+    </div>
+
+    <div class="card project-card">
+      <div class="proj-img algo-img"><div class="proj-label">Database Engineering &amp; Analytics</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">Oracle SQL</span><span class="tag">Database</span><span class="tag">Analytics</span></div>
+        <h3 class="proj-title">Algorithmic Trading Database System</h3>
+        <p class="proj-desc">Designed a relational database for managing stock auctions, bids, and transactions. Optimized queries and schema using normalization — strong data modeling skills relevant to financial analytics and security.</p>
+        <p class="proj-stack">Oracle SQL · Normalization · Query Optimization · ERD</p>
+        <a href="https://github.com/heetgala/Algo-Trading-Database-Project" target="_blank" rel="noopener" class="btn btn-sm btn-outline">View Project ↗</a>
+      </div>
+    </div>
+
+    <div class="card project-card">
+      <div class="proj-img food-img"><div class="proj-label">Full-Stack Mobile Application</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">Android</span><span class="tag">Firebase</span><span class="tag">Full-Stack</span></div>
+        <h3 class="proj-title">Food Delivery Application</h3>
+        <p class="proj-desc">Multi-role Android application supporting customers, restaurants, and delivery personnel. Firebase authentication and real-time database — showcasing full-stack application logic and secure system design.</p>
+        <p class="proj-stack">Android · Firebase · Java · REST APIs</p>
+        <a href="https://github.com/heetgala/Food-Delivery-App" target="_blank" rel="noopener" class="btn btn-sm btn-outline">View Project ↗</a>
+      </div>
+    </div>
+
+    <div class="card project-card">
+      <div class="proj-img movie-img"><div class="proj-label">Object-Oriented System Design</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">Java</span><span class="tag">OOP</span><span class="tag">System Design</span></div>
+        <h3 class="proj-title">Movie Booking System</h3>
+        <p class="proj-desc">Java-based ticket booking platform with seat selection, movie listings, and secure transaction handling. Applied object-oriented design principles and clean system structuring.</p>
+        <p class="proj-stack">Java · OOP · Design Patterns · JDBC</p>
+        <a href="https://github.com/heetgala/Movie-Booking-System" target="_blank" rel="noopener" class="btn btn-sm btn-outline">View Project ↗</a>
+      </div>
+    </div>
+
+    <div class="card project-card">
+      <div class="proj-img medical-img"><div class="proj-label">Applied Machine Learning</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">ML</span><span class="tag">CART</span><span class="tag">Healthcare</span></div>
+        <h3 class="proj-title">Medical Data Analysis</h3>
+        <p class="proj-desc">Predictive model using CART algorithm to recommend drugs based on patient attributes. Focused on data preprocessing, feature selection, and model evaluation — applied ML in real-world healthcare scenarios.</p>
+        <p class="proj-stack">Python · Scikit-learn · Pandas · CART</p>
+        <a href="https://github.com/heetgala/Medical-Data-Analysis" target="_blank" rel="noopener" class="btn btn-sm btn-outline">View Project ↗</a>
+      </div>
+    </div>
+
+    <div class="card project-card">
+      <div class="proj-img sign-img"><div class="proj-label">Computer Vision &amp; Real-Time ML</div></div>
+      <div class="proj-meta">
+        <div class="tags"><span class="tag">OpenCV</span><span class="tag">ML</span><span class="tag">Computer Vision</span></div>
+        <h3 class="proj-title">Real-Time Sign Language Detection</h3>
+        <p class="proj-desc">Real-time gesture recognition system using OpenCV and ML models to recognize hand gestures, enabling communication assistance for nonverbal users.</p>
+        <p class="proj-stack">Python · OpenCV · NumPy · TensorFlow · MediaPipe</p>
+        <a href="https://github.com/heetgala/Real-Time-Sign-Language-Detection" target="_blank" rel="noopener" class="btn btn-sm btn-outline">View Project ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ 8. SKILLS ARSENAL ══════════════════ -->
+<section class="section" id="skills">
+  <div class="section-header">
+    <div class="eyebrow">🎨 My Security</div>
+    <h2 class="section-title"><em class="accent">Arsenal</em></h2>
+    <p class="section-sub">The tools, languages, platforms, and frameworks I use to build and break secure systems.</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card"><div class="skill-icon">🐉</div><div class="skill-name">Kali Linux</div></div>
+    <div class="skill-card"><div class="skill-icon">🔴</div><div class="skill-name">Burp Suite</div></div>
+    <div class="skill-card"><div class="skill-icon">💻</div><div class="skill-name">Metasploit</div></div>
+    <div class="skill-card"><div class="skill-icon">🗺️</div><div class="skill-name">Nmap</div></div>
+    <div class="skill-card"><div class="skill-icon">☁️</div><div class="skill-name">AWS Security</div></div>
+    <div class="skill-card"><div class="skill-icon">🦈</div><div class="skill-name">Wireshark</div></div>
+    <div class="skill-card"><div class="skill-icon">📊</div><div class="skill-name">Splunk</div></div>
+    <div class="skill-card"><div class="skill-icon">🔍</div><div class="skill-name">Nessus</div></div>
+    <div class="skill-card"><div class="skill-icon">🐍</div><div class="skill-name">Python</div></div>
+    <div class="skill-card"><div class="skill-icon">🗄️</div><div class="skill-name">SQLMap</div></div>
+    <div class="skill-card"><div class="skill-icon">💧</div><div class="skill-name">Hydra</div></div>
+    <div class="skill-card"><div class="skill-icon">🕷️</div><div class="skill-name">OWASP ZAP</div></div>
+    <div class="skill-card"><div class="skill-icon">🔵</div><div class="skill-name">Azure Sentinel</div></div>
+    <div class="skill-card"><div class="skill-icon">📡</div><div class="skill-name">QRadar</div></div>
+    <div class="skill-card"><div class="skill-icon">🛡️</div><div class="skill-name">Wazuh</div></div>
+    <div class="skill-card"><div class="skill-icon">🐳</div><div class="skill-name">Docker</div></div>
+    <div class="skill-card"><div class="skill-icon">☸️</div><div class="skill-name">Kubernetes</div></div>
+    <div class="skill-card"><div class="skill-icon">⚡</div><div class="skill-name">Snort/Suricata</div></div>
+    <div class="skill-card"><div class="skill-icon">🔬</div><div class="skill-name">Ghidra</div></div>
+    <div class="skill-card"><div class="skill-icon">🧪</div><div class="skill-name">Volatility</div></div>
+    <div class="skill-card"><div class="skill-icon">🔗</div><div class="skill-name">YARA</div></div>
+    <div class="skill-card"><div class="skill-icon">📋</div><div class="skill-name">Elastic SIEM</div></div>
+    <div class="skill-card"><div class="skill-icon">🌐</div><div class="skill-name">Velociraptor</div></div>
+    <div class="skill-card"><div class="skill-icon">🎯</div><div class="skill-name">Cobalt Strike</div></div>
+  </div>
+
+  <div class="skills-categories">
+    <div class="skill-group">
+      <div class="skill-group-label">Cybersecurity Skills</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Cloud Security</span><span class="skill-tag">Penetration Testing</span>
+        <span class="skill-tag">Incident Response</span><span class="skill-tag">Malware Analysis</span>
+        <span class="skill-tag">Threat Intelligence</span><span class="skill-tag">Security Architecture</span>
+        <span class="skill-tag">Vulnerability Assessment</span><span class="skill-tag">Endpoint Security</span>
+        <span class="skill-tag">Red Teaming</span><span class="skill-tag">SIEM Implementation</span>
+        <span class="skill-tag">Threat Modeling</span><span class="skill-tag">Secure SDLC</span>
+        <span class="skill-tag">Digital Forensics</span><span class="skill-tag">Reverse Engineering</span>
+        <span class="skill-tag">Active Directory Security</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-label">Programming</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Python</span><span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Bash</span><span class="skill-tag">PowerShell</span>
+        <span class="skill-tag">C / C++</span><span class="skill-tag">Java</span>
+        <span class="skill-tag">SQL</span><span class="skill-tag">PHP</span>
+        <span class="skill-tag">Assembly (MIPS)</span><span class="skill-tag">R</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-label">Cloud &amp; Systems</div>
+      <div class="skill-tags">
+        <span class="skill-tag">AWS</span><span class="skill-tag">Azure</span>
+        <span class="skill-tag">GCP</span><span class="skill-tag">Docker</span>
+        <span class="skill-tag">Kubernetes</span><span class="skill-tag">Linux</span>
+        <span class="skill-tag">Windows Server</span><span class="skill-tag">Git</span>
+        <span class="skill-tag">Ansible</span><span class="skill-tag">Terraform</span>
+        <span class="skill-tag">CI/CD Pipelines</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-label">Frameworks &amp; Standards</div>
+      <div class="skill-tags">
+        <span class="skill-tag">MITRE ATT&amp;CK</span><span class="skill-tag">NIST CSF</span>
+        <span class="skill-tag">ISO 27001</span><span class="skill-tag">CIS Benchmarks</span>
+        <span class="skill-tag">OWASP Top 10</span><span class="skill-tag">Zero Trust</span>
+        <span class="skill-tag">OAuth / SAML</span><span class="skill-tag">PCI DSS</span>
+        <span class="skill-tag">GDPR / HIPAA / DPDPA</span><span class="skill-tag">EDR / SOAR</span>
+        <span class="skill-tag">Kill Chain</span><span class="skill-tag">PTES</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ BLOG ══════════════════ -->
+<section class="section" id="blog">
+  <div class="section-header">
+    <div class="eyebrow">✍️ Thought Leadership</div>
+    <h2 class="section-title">My <em class="accent">Blog</em></h2>
+    <p class="section-sub">Writing in-depth articles on cybersecurity trends, real-world threats, and technical breakdowns — covering nation-state attacks, cloud security, and the evolving threat landscape.</p>
+  </div>
+
+  <div class="blog-wrap">
+    <div class="blog-carousel" id="blogCarousel">
+      <a href="https://medium.com/@heetgala" class="card blog-card" target="_blank" rel="noopener">
+        <div class="blog-img blog-img-1"><span class="blog-cat">🛡️ Security Awareness</span></div>
+        <div class="blog-body">
+          <div class="blog-avatar-wrap"><div class="blog-avatar">HG</div></div>
+          <div class="blog-content">
+            <h3 class="blog-title">You Hacked Yourself — And You Didn't Even Know It</h3>
+            <p class="blog-desc">A technical breakdown of the most overlooked attack surfaces in everyday life — from browser extensions to misconfigured cloud accounts and shadow IT risks.</p>
+            <div class="blog-footer-row"><span class="blog-author">Heet Gala</span><span class="blog-read">5 min read ↗</span></div>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://medium.com/@heetgala" class="card blog-card" target="_blank" rel="noopener">
+        <div class="blog-img blog-img-2"><span class="blog-cat">🌐 Nation-State Threats</span></div>
+        <div class="blog-body">
+          <div class="blog-avatar-wrap"><div class="blog-avatar">HG</div></div>
+          <div class="blog-content">
+            <h3 class="blog-title">Iranian Hackers Are Inside U.S. Networks — And It's More Serious Than You Think</h3>
+            <p class="blog-desc">An in-depth analysis of APT intrusion campaigns targeting critical U.S. infrastructure — TTPs, lateral movement strategies, and what defenders must prioritize now.</p>
+            <div class="blog-footer-row"><span class="blog-author">Heet Gala</span><span class="blog-read">7 min read ↗</span></div>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://medium.com/@heetgala" class="card blog-card blog-more" target="_blank" rel="noopener">
+        <div class="blog-more-inner">
+          <div class="blog-more-icon">M</div>
+          <h3 class="blog-more-title">More on Medium</h3>
+          <p class="blog-more-desc">Explore the full collection — technical deep-dives, threat intelligence, cloud security, and ethical hacking insights.</p>
+          <span class="btn btn-primary" style="margin-top:1rem;">Visit Medium ↗</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="carouselPrev" aria-label="Previous article">‹</button>
+      <div class="carousel-dots">
+        <button class="dot active" data-idx="0" aria-label="Article 1"></button>
+        <button class="dot" data-idx="1" aria-label="Article 2"></button>
+        <button class="dot" data-idx="2" aria-label="More articles"></button>
+      </div>
+      <button class="carousel-btn" id="carouselNext" aria-label="Next article">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ CO-CURRICULAR ACTIVITIES ══════════════════ -->
+<section class="section" id="activities">
+  <div class="section-header">
+    <div class="eyebrow">🎯 Beyond the Terminal</div>
+    <h2 class="section-title">Co-Curricular <em class="accent">Activities</em></h2>
+    <p class="section-sub">Leadership, competitions, and continuous learning across the cybersecurity ecosystem.</p>
+  </div>
+
+  <div class="activity-sub-label">🏆 Leadership &amp; Volunteering</div>
+  <div class="activities-grid">
+    <div class="card activity-card"><span class="act-icon">👥</span><div class="act-body"><div class="act-role">Vice President</div><div class="act-org">NMIMS CyberTechClub</div><p class="act-desc">Mentored 50+ students in cybersecurity fundamentals and CTF strategies. Helped 3 students secure internships. Led the first Cybersecurity Awareness Month event with 1,000+ participants.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">🏛️</span><div class="act-body"><div class="act-role">Business Management Executive</div><div class="act-org">Students' Council (MPSTME)</div><p class="act-desc">Managed $10,000+ budgets for student-led initiatives. Coordinated cross-functional teams and organized large-scale events.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">🌱</span><div class="act-body"><div class="act-role">Volunteer</div><div class="act-org">Clean Green Health Foundation</div><p class="act-desc">Simplified health and environmental concepts for public awareness. Led campaigns promoting sustainability and community education.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">⚽</span><div class="act-body"><div class="act-role">Sports Official</div><div class="act-org">UMD Intramural Sports</div><p class="act-desc">Officiating intramural sports at the University of Maryland since Jan 2026 — developing leadership, communication, and real-time decision-making skills.</p></div></div>
+  </div>
+
+  <div class="activity-sub-label" style="margin-top:2rem;">🏅 Competitions &amp; Events</div>
+  <div class="activities-grid">
+    <div class="card activity-card"><span class="act-icon">🚩</span><div class="act-body"><div class="act-role">Competitor · Top 1000 / 10,000+ Teams</div><div class="act-org">PicoCTF &amp; Hack The Box University CTF</div><p class="act-desc">Ranked globally in PicoCTF and competed in 3 HTB University CTFs representing NMIMS. Categories: web exploitation, reverse engineering, forensics, and cryptography.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">💡</span><div class="act-body"><div class="act-role">Participant</div><div class="act-org">Cyber Cypher Hackathon</div><p class="act-desc">Developed a security-focused solution under time pressure. Applied rapid prototyping and real-world threat modeling to deliver a working proof-of-concept.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">🎓</span><div class="act-body"><div class="act-role">Participant</div><div class="act-org">IIM Bangalore — Eximius 2023</div><p class="act-desc">India's premier entrepreneurship summit — developed business acumen, startup mindset, and understanding of the intersection between technology and entrepreneurship.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">🛒</span><div class="act-body"><div class="act-role">Participant — Software Development Track</div><div class="act-org">Flipkart GRID 5.0</div><p class="act-desc">Competed in Flipkart's national-level engineering challenge, building and presenting a scalable software solution evaluated across multiple rounds.</p></div></div>
+  </div>
+
+  <div class="activity-sub-label" style="margin-top:2rem;">🧠 Continuous Learning &amp; Community</div>
+  <div class="activities-grid">
+    <div class="card activity-card"><span class="act-icon">🔐</span><div class="act-body"><div class="act-role">Active Practitioner</div><div class="act-org">TryHackMe &amp; Hack The Box Labs</div><p class="act-desc">Hands-on learning through real-world hacking scenarios. Deep experience exploiting Active Directory misconfigurations, Linux privilege escalation, and web vulnerabilities.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">🕸️</span><div class="act-body"><div class="act-role">Self-Directed Study</div><div class="act-org">PortSwigger Web Security Academy</div><p class="act-desc">Structured labs covering SQL Injection, XSS, CSRF, SSRF, authentication bypass, XXE, and IDOR — building mastery in OWASP Top 10 attack categories.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">🏙️</span><div class="act-body"><div class="act-role">Attendee</div><div class="act-org">DEF CON</div><p class="act-desc">Engaged with the global hacker community — participated in hands-on villages, CTF competitions, and red/blue team exercises.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">🎤</span><div class="act-body"><div class="act-role">Attendee</div><div class="act-org">Black Hat &amp; Security BSides</div><p class="act-desc">Black Hat briefings on penetration testing, exploit development, malware analysis, and AI security. BSides sessions on emerging defensive strategies.</p></div></div>
+    <div class="card activity-card"><span class="act-icon">✍️</span><div class="act-body"><div class="act-role">Technical Writer</div><div class="act-org">Medium — Cybersecurity Blog</div><p class="act-desc">Writing in-depth technical articles on cybersecurity trends, real-world threats, and offensive/defensive techniques for a growing technical audience.</p></div></div>
+  </div>
+</section>
+
+<!-- ══════════════════ CONTACT ══════════════════ -->
+<section class="section" id="contact">
+  <div class="contact-grid">
+    <div class="card contact-intro">
+      <div class="contact-avatar">HG</div>
+      <h2 class="contact-heading">📡 Let's <em class="accent">Connect!</em></h2>
+      <p style="color:var(--text-muted)">Whether you're looking for a cybersecurity professional, want to collaborate on security research, or discuss the latest vulnerabilities — I'd love to hear from you.</p>
+    </div>
+    <div class="card contact-email">
+      <div class="eyebrow">📨 Prefer</div>
+      <h3 class="card-title"><em class="accent">Email?</em></h3>
+      <p style="color:var(--text-muted);font-size:.9rem">Got questions about penetration testing, cloud security, or collaboration? I'll get back to you as soon as possible.</p>
+      <a href="mailto:hgala7056@gmail.com" class="btn btn-primary" style="margin-top:1.25rem">Email me ↗</a>
+    </div>
+    <div class="card contact-form-card">
+      <h3 class="card-title">🤝 Get in <em class="accent">Touch</em></h3>
+      <p style="color:var(--text-muted);font-size:.85rem;margin-bottom:1.25rem">Have a security project or research opportunity? Drop a message!</p>
+      <div class="contact-form">
+        <input type="text"  class="form-input" placeholder="Your Name"         id="formName"/>
+        <input type="email" class="form-input" placeholder="Your Email"        id="formEmail"/>
+        <textarea           class="form-input form-textarea" placeholder="Leave me a message" id="formMsg"></textarea>
+        <button class="btn btn-primary btn-full" id="submitBtn">Send Message</button>
+      </div>
+    </div>
+    <div class="card social-card">
+      <h3 class="card-title">🌟 Stay <em class="accent">Connected!</em></h3>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/heetgala-911660150" target="_blank" rel="noopener" class="social-link"><span class="social-icon">in</span><span>LinkedIn</span></a>
+        <a href="https://github.com/heetgala"                     target="_blank" rel="noopener" class="social-link"><span class="social-icon">GH</span><span>GitHub</span></a>
+        <a href="https://medium.com/@heetgala"                    target="_blank" rel="noopener" class="social-link"><span class="social-icon">M</span><span>Medium</span></a>
+        <a href="https://tryhackme.com/p/heetgala"                target="_blank" rel="noopener" class="social-link"><span class="social-icon">🔐</span><span>TryHackMe</span></a>
+      </div>
+      <a href="Heet-Rajesh-Gala-Resume.pdf" download class="btn btn-secondary" style="margin-top:1.5rem;width:100%">Download Resume ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="nav-initials nav-initials-sm">HG</span>
+      <div><div class="nav-name">Heet Gala</div><div class="nav-role">Defender of Digital Infrastructure</div></div>
+    </div>
+    <div class="footer-copy">Designed by <strong>Heet</strong> · © 2026, All Rights Reserved.</div>
+  </div>
+</footer>
+
+<!-- BOTTOM NAV (mobile) -->
+<nav class="bottom-nav" aria-label="Mobile navigation">
+  <a href="#home"       class="bnav-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg><span>Home</span></a>
+  <a href="#about"      class="bnav-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>About</span></a>
+  <a href="#experience" class="bnav-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg><span>Exp</span></a>
+  <a href="#projects"   class="bnav-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg><span>Projects</span></a>
+  <a href="#contact"    class="bnav-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>Contact</span></a>
+</nav>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
