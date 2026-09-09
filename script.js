@@ -1,5 +1,5 @@
 /* ================================================================
-   Heet Gala Portfolio — script.js
+   Heet Gala Portfolio | script.js
    Section order: home → about → experience → certifications →
                   research → projects → earlier-work → skills →
                   blog → activities → contact
@@ -199,6 +199,9 @@ function handleSubmit() {
     if (el) el.value = '';
   });
   showToast('Opening your email client 🚀');
+
+  // Give the mail client a moment to launch, then show the thank-you page
+  setTimeout(() => { window.location.href = '/thank-you.html'; }, 1500);
 }
 
 // Also support legacy onclick="handleSubmit()" in markup
